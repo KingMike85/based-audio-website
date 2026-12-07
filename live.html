@@ -12,22 +12,22 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sahaya Live | Paid live shows for independent artists in the UK</title>
-  <meta name="description" content="Sahaya Live books independent artists for paid shows across the UK, starting in London, Birmingham, Manchester and Newcastle. No pay-to-play, no joining fee.">
+  <title>Sahaya Live | Get paid to play live. Free for independent artists</title>
+  <meta name="description" content="Get paid to play live. Sahaya Live finds paid gigs for independent artists in London, Birmingham, Manchester, Newcastle and around. Free to join, no pay-to-play, you choose every show.">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://www.basedaudio.co.uk/live.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sahaya">
-  <meta property="og:title" content="Sahaya Live | Paid live shows for independent artists in the UK">
-  <meta property="og:description" content="Sahaya Live books independent artists for paid shows across the UK, starting in London, Birmingham, Manchester and Newcastle. No pay-to-play, no joining fee.">
+  <meta property="og:title" content="Sahaya Live | Get paid to play live. Free for independent artists">
+  <meta property="og:description" content="Get paid to play live. Sahaya Live finds paid gigs for independent artists in London, Birmingham, Manchester, Newcastle and around. Free to join, no pay-to-play, you choose every show.">
   <meta property="og:url" content="https://www.basedaudio.co.uk/live.html">
   <meta property="og:image" content="https://www.basedaudio.co.uk/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sahaya Live | Paid live shows for independent artists in the UK">
-  <meta name="twitter:description" content="Sahaya Live books independent artists for paid shows across the UK, starting in London, Birmingham, Manchester and Newcastle. No pay-to-play, no joining fee.">
+  <meta name="twitter:title" content="Sahaya Live | Get paid to play live. Free for independent artists">
+  <meta name="twitter:description" content="Get paid to play live. Sahaya Live finds paid gigs for independent artists in London, Birmingham, Manchester, Newcastle and around. Free to join, no pay-to-play, you choose every show.">
   <meta name="twitter:image" content="https://www.basedaudio.co.uk/og-image.png">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
         "addressCountry": "GB"
       },
       "sameAs": [
-        "https://instagram.com/basedaudio.co.uk"
+        "https://www.instagram.com/sahaya.group/"
       ]
     },
     {
@@ -81,6 +81,51 @@
       ],
       "description": "Sahaya Live connects independent artists with paid live shows through promoters, venues and live partners across the UK. The promoter pays the performance fee and there is no joining fee for artists.",
       "url": "https://www.basedaudio.co.uk/live.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It's free to join and you never pay to play. The promoter pays the performance fee, and Sahaya takes its fee from the booking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much will I get paid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the show. You'll see the fee before you say yes, so there are no surprises."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are the gigs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We're starting in London, Birmingham, Manchester and Newcastle, plus the towns around them. We'll only bring you shows that make sense for where you're based."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a big following?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You need your own music and a live set you can stand behind. Solo, acoustic, DJ, DJ and vocal, or full band."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to take every show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You choose every show. If an offer doesn't suit you, just pass."
+          }
+        }
+      ]
     }
   ]
 }
@@ -878,6 +923,87 @@
       .city-note { text-align: left; }
       .city--more .city-name, .paid .h2 .outline, .finale .h2 .outline { -webkit-text-stroke-width: 1px; }
     }
+    /* ---------- FAQ ---------- */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: clamp(32px, 6vw, 96px);
+      align-items: start;
+    }
+    .faq-list { border-top: 1px solid var(--line-strong); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      padding: 20px 0;
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--paper);
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      font-family: var(--display);
+      font-size: 30px;
+      line-height: 1;
+      color: var(--muted);
+      transition: transform .25s ease;
+    }
+    .faq-item[open] summary::after { transform: rotate(45deg); color: var(--paper); }
+    .faq-item summary:hover { color: #fff; }
+    .faq-item p { padding: 0 0 22px; color: var(--muted); max-width: 62ch; }
+    @media (max-width: 980px) { .faq-grid { grid-template-columns: 1fr; } }
+
+    /* ---------- SIMPLE VERSION ---------- */
+    .deal { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line-strong); }
+    .deal > div { padding: 32px 28px 8px 0; }
+    .deal > div + div { padding-left: 28px; border-left: 1px solid var(--line); }
+    .deal h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(40px, 4.4vw, 64px); line-height: 0.92; margin-bottom: 14px; }
+    .deal h3 span { color: var(--cyan); }
+    .deal p { color: var(--muted); max-width: 34ch; }
+    .cities-one { margin-top: 32px; color: var(--muted); max-width: 60ch; }
+    .hero-price { margin-top: 18px; font-size: 15px; color: var(--muted); }
+    .join-kicker { font-size: 15px; color: var(--cyan); margin-bottom: 16px; }
+    @media (max-width: 760px) { .city-name { font-size: clamp(44px, 12vw, 150px); } }
+    @media (max-width: 980px) {
+      .deal { grid-template-columns: 1fr; }
+      .deal > div, .deal > div + div { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
+    }
+    /* ---------- INSTAGRAM FOLLOW ---------- */
+    .ig-icon { flex: none; }
+    .ig-band { padding: clamp(56px, 7vw, 96px) 0; border-top: 1px solid var(--line); }
+    .ig-band-inner { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; }
+    .ig-kicker { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+    .ig-handle { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(44px, 7vw, 104px); line-height: 0.9; }
+    .ig-handle a { color: inherit; text-decoration: none; }
+    .ig-handle a:hover { color: var(--blue); }
+    .ig-band p { color: var(--muted); max-width: 42ch; margin-top: 16px; }
+    .ig-btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; background: var(--paper); color: var(--black, #000007); font-weight: 600; text-decoration: none; white-space: nowrap; transition: transform .2s ease; }
+    .ig-btn:hover { transform: translateY(-2px); }
+    .footer-ig { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+    .footer-ig:hover { color: var(--paper); }
+    .ig-toast {
+      position: fixed; right: 20px; bottom: 20px; z-index: 60; width: min(340px, calc(100vw - 32px));
+      display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: start;
+      padding: 18px 18px 18px 20px; background: rgba(12, 12, 20, 0.96); border: 1px solid var(--line-strong);
+      border-radius: 10px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); backdrop-filter: blur(10px);
+      transform: translateY(24px); opacity: 0; pointer-events: none; transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .45s ease;
+    }
+    .ig-toast.is-on { transform: none; opacity: 1; pointer-events: auto; }
+    .ig-toast-title { font-weight: 600; font-size: 15px; }
+    .ig-toast-text { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+    .ig-toast .ig-btn { grid-column: 1 / -1; justify-content: center; margin-top: 8px; padding: 12px 18px; font-size: 14px; }
+    .ig-close { width: 28px; height: 28px; border-radius: 50%; border: 0; background: transparent; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+    .ig-close:hover { color: var(--paper); background: rgba(242, 239, 233, 0.08); }
+    .form-status a { color: var(--paper); }
+    .ig-band-inner > div { min-width: 0; }
+    @media (max-width: 640px) { .ig-toast { right: 16px; bottom: 16px; } .ig-handle { font-size: 9.6vw; } }
+    @media (prefers-reduced-motion: reduce) { .ig-toast { transition: none; } }
   </style>
 </head>
 <body>
@@ -904,7 +1030,7 @@
         <li><a href="live.html" aria-current="page">Sahaya Live</a></li>
         <li><a href="brands.html">Brands</a></li>
         <li><a href="on-record.html">On Record</a></li>
-        <li><a href="#join" class="nav-cta">Join the roster</a></li>
+        <li><a href="#join" class="nav-cta" data-cta="nav">Join free</a></li>
       </ul>
     </div>
   </nav>
@@ -917,14 +1043,15 @@
           <div>
             <p class="hero-kicker">Sahaya Live</p>
             <h1 class="hero-title">
-              <span class="line">Leave the screen.</span>
-              <span class="line line-2">Play the room.</span>
+              <span class="line">Get paid</span>
+              <span class="line line-2">to play live.</span>
             </h1>
-            <p class="hero-sub">Sahaya Live gets independent artists booked for <strong>paid shows across the UK</strong>. We work directly with promoters, venues and live partners to find the right gigs for the right acts, from support slots and showcases to headline nights. You tell us where you can play. We do the chasing.</p>
+            <p class="hero-sub">We find <strong>paid gigs</strong> for independent artists across the UK. You tell us where you can play. We do the chasing. You choose which shows to take.</p>
             <div class="hero-actions">
-              <a href="#join" class="btn btn-solid">Join the roster</a>
+              <a href="#join" class="btn btn-solid" data-cta="hero">Join free</a>
               <a href="#how" class="btn btn-line">How it works</a>
             </div>
+            <p class="hero-price"><strong>Free to join.</strong> No pay-to-play. No obligation.</p>
           </div>
 
           <div class="hero-side">
@@ -933,7 +1060,7 @@
               <span class="live-stat-label">Shows booked so far</span>
             </div>
           <aside class="slip" aria-label="What a booking offer from us includes">
-            <div class="slip-head"><strong>What lands in your inbox</strong><span>New offer</span></div>
+            <div class="slip-head"><strong>What we send you</strong><span>New offer</span></div>
             <ul class="slip-rows">
               <li><span>City</span><span>Where you said you'd play</span></li>
               <li><span>Date</span><span>Set before you say yes</span></li>
@@ -951,32 +1078,27 @@
       </div>
     </section>
 
-    <!-- RIGHT ROOM -->
-    <section class="section-pad rule" id="why">
+    <!-- THE DEAL -->
+    <section class="section-pad rule" id="deal">
       <div class="wrap">
         <div class="section-head">
-          <h2 class="h2">The right room matters</h2>
-          <p class="section-intro">A stage on its own isn't the point. Plenty of gigs cost you a Saturday, a train fare and a set to twelve people who came for someone else.</p>
+          <h2 class="h2">The deal</h2>
+          <p class="section-intro">Three things to know. That&rsquo;s it.</p>
         </div>
-        <div class="factors">
-          <div class="factor">
-            <h3>The city</h3>
-            <p>Somewhere you can actually get to, and somewhere your music has a reason to land.</p>
+        <div class="deal">
+          <div>
+            <h3>Free <span>to join</span></h3>
+            <p>No joining fee. No paying to get on a stage.</p>
           </div>
-          <div class="factor">
-            <h3>The crowd</h3>
-            <p>People who came for your kind of night, not a bill thrown together at random.</p>
+          <div>
+            <h3>You <span>get paid</span></h3>
+            <p>The promoter pays your performance fee. You pay nothing to find the show.</p>
           </div>
-          <div class="factor">
-            <h3>The promoter</h3>
-            <p>Someone who fills rooms, looks after acts and wants to book you again.</p>
-          </div>
-          <div class="factor">
-            <h3>The fee</h3>
-            <p>Agreed upfront and on the table before you commit to anything.</p>
+          <div>
+            <h3>You <span>choose</span></h3>
+            <p>You see the city, date, venue and fee before you say yes. Don&rsquo;t like it? Pass.</p>
           </div>
         </div>
-        <p class="closing-line">So we don't drop you on a listings board and leave you to chase. <strong>We build the network, talk to the promoters and only put you forward for shows that make sense.</strong> Your job is to be ready when the call comes.</p>
       </div>
     </section>
 
@@ -984,44 +1106,26 @@
     <section class="section-pad rule" id="how">
       <div class="wrap">
         <div class="section-head">
-          <h2 class="h2">How Sahaya Live works</h2>
-          <p class="section-intro">You tell us where you can play. We go looking. Three moves, in order.</p>
+          <h2 class="h2">How it works</h2>
+          <p class="section-intro">Three steps. You do the first and the last. We do the middle.</p>
         </div>
         <ol class="tracklist">
           <li class="track">
             <span class="track-no">01</span>
             <h3 class="track-title">Join the roster</h3>
-            <p class="track-desc">Tell us about your music, your live setup and the cities you can realistically get to. Solo, DJ, acoustic or full band: if you can put on a show, we want to know what that show looks like.</p>
+            <p class="track-desc">Tell us about your music, your live set and the cities you can get to. It takes a few minutes.</p>
           </li>
           <li class="track">
             <span class="track-no">02</span>
-            <h3 class="track-title">We work the network</h3>
-            <p class="track-desc">We build relationships with promoters, venues, agents and live partners across the UK. When they need an act, we know who's available. When you need a show, we know who to call. You stop spending your week emailing promoters. That part's on us.</p>
+            <h3 class="track-title">We find the gigs</h3>
+            <p class="track-desc">We talk to promoters and venues across the UK, so you don&rsquo;t spend your week chasing them.</p>
           </li>
           <li class="track">
             <span class="track-no">03</span>
-            <h3 class="track-title">We bring you the show</h3>
-            <p class="track-desc">When there's a fit, you get the full picture: city, date, venue, set and fee. You decide. No mystery, no obligation. Say yes and we get it booked.</p>
+            <h3 class="track-title">You say yes or no</h3>
+            <p class="track-desc">You get the city, date, venue, set and fee. Like it? We book it.</p>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- PAID -->
-    <section class="section-pad rule" id="paid">
-      <div class="wrap paid">
-        <div>
-          <h2 class="h2">Not <span style="white-space:nowrap">pay-to-play.</span> <span class="outline">You play, you get paid.</span></h2>
-        </div>
-        <div>
-          <p class="section-intro">Sahaya Live isn't another scheme where artists pay for the privilege of getting on a stage. Here's where the money goes.</p>
-          <ul class="money-flow" style="margin-top:32px">
-            <li><span class="who">The promoter</span><span class="what">Pays the performance fee.</span></li>
-            <li><span class="who">Sahaya</span><span class="what">Takes its fee from the booking.</span></li>
-            <li><span class="who">You</span><span class="what">Pay nothing to join and nothing to find the show.</span></li>
-          </ul>
-          <p class="paid-note">That's how it should work.</p>
-        </div>
       </div>
     </section>
 
@@ -1030,7 +1134,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 class="h2">Where we're booking</h2>
-          <p class="section-intro">Start local, build outward. Sahaya Live is launching around four key UK music markets.</p>
+          <p class="section-intro">Four UK cities to start, plus the towns around them.</p>
         </div>
         <ul class="cities">
           <li class="city"><span class="city-name">London</span></li>
@@ -1039,35 +1143,18 @@
           <li class="city"><span class="city-name">Newcastle</span></li>
           <li class="city city--more"><span class="city-name">And around</span><span class="city-note">The surrounding towns and cities</span></li>
         </ul>
-        <div class="cities-foot">
-          <p>Tell us where you're based and how far you're prepared to travel.</p>
-          <p>We'll only bring you shows that make sense for where you are, not a four-hour drive for a twenty-minute slot.</p>
-        </div>
+        <p class="cities-one">Tell us where you&rsquo;re based. We&rsquo;ll only bring you shows that make sense for you, not a four-hour drive for a twenty-minute slot.</p>
       </div>
     </section>
 
-    <!-- WHAT PROMOTERS WANT -->
+    <!-- WHO CAN JOIN -->
     <section class="section-pad rule" id="who">
       <div class="wrap">
         <div class="section-head">
-          <h2 class="h2">You don't need a million followers</h2>
-          <p class="section-intro">You do need to be able to perform. We care about the show, not just the number next to your name.</p>
+          <h2 class="h2">You don&rsquo;t need a million followers</h2>
+          <p class="section-intro">If you&rsquo;ve got your own music and a set you can stand behind, you can join. Any of these work:</p>
         </div>
-        <div class="looking">
-          <div>
-            <h3>Original music</h3>
-            <p>Two records out or twenty. What matters is that it's yours.</p>
-          </div>
-          <div>
-            <h3>A clear identity</h3>
-            <p>A promoter should be able to tell who you are and what kind of night you belong on.</p>
-          </div>
-          <div>
-            <h3>A set you can stand behind</h3>
-            <p>Something you can confidently put in front of a room, however big or small that room is.</p>
-          </div>
-        </div>
-        <ul class="formats" aria-label="Live formats we book">
+        <ul class="formats" aria-label="Live formats we book" style="margin-top:0">
           <li>Solo</li>
           <li>Acoustic</li>
           <li>DJ</li>
@@ -1077,101 +1164,35 @@
       </div>
     </section>
 
-    <!-- MORE THAN A BOOKING -->
-    <section class="section-pad rule" id="more">
-      <div class="wrap stack">
+    <!-- FAQ -->
+    <section class="section-pad rule" id="faq">
+      <div class="wrap faq-grid">
         <div>
-          <h2 class="h2">More than a booking</h2>
-          <p class="section-intro" style="margin-top:28px">Sahaya Live is part of Sahaya, so your live career isn't treated as separate from everything else you're building. The aim isn't just another gig. It's making each part of your career work harder for the others.</p>
+          <h2 class="h2">Quick answers</h2>
+          <p class="section-intro" style="margin-top:24px">Anything else? Email <a href="mailto:michael@basedaudio.co.uk" class="text-link">michael@basedaudio.co.uk</a>.</p>
         </div>
-        <ul class="stack-list">
-          <li>
-            <span class="name">Streaming</span>
-            <p>Sahaya reads what's happening across your Spotify catalogue and spots the records gaining traction.</p>
-          </li>
-          <li>
-            <span class="name">Campaigns</span>
-            <p>When new music is coming, we build campaigns around the moments that matter. <a href="index.html" class="text-link">See how we run them</a>.</p>
-          </li>
-          <li>
-            <span class="name">Live</span>
-            <p>The show becomes part of the campaign, putting the people finding you online in the same room as you.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- PROMOTERS -->
-    <section class="section-pad rule" id="promoters">
-      <div class="wrap contact-grid">
-        <div>
-          <p class="hero-kicker">For promoters and venues</p>
-          <h2 class="h2">Need an artist?</h2>
-          <p class="contact-lede">Tell us what the room needs. We're building a roster of independent artists across the UK, covering different genres, formats and stages of development. Send us the brief and we'll come back with acts that fit.</p>
-          <ul class="promoter-list">
-            <li>No endless submissions</li>
-            <li>No trawling Instagram</li>
-            <li>No fifty irrelevant emails</li>
-          </ul>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Does it cost anything?</summary>
+            <p>No. It&rsquo;s free to join and you never pay to play. The promoter pays the performance fee, and Sahaya takes its fee from the booking.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How much will I get paid?</summary>
+            <p>It depends on the show. You&rsquo;ll see the fee before you say yes, so there are no surprises.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where are the gigs?</summary>
+            <p>We&rsquo;re starting in London, Birmingham, Manchester and Newcastle, plus the towns around them. We&rsquo;ll only bring you shows that make sense for where you&rsquo;re based.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need a big following?</summary>
+            <p>No. You need your own music and a live set you can stand behind. Solo, acoustic, DJ, DJ and vocal, or full band.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I have to take every show?</summary>
+            <p>No. You choose every show. If an offer doesn&rsquo;t suit you, just pass.</p>
+          </details>
         </div>
-
-        <form class="form js-form" action="https://formspree.io/f/xojzjjqp" method="POST" novalidate data-label="Send the brief">
-          <input type="hidden" name="_subject" value="Sahaya Live: new promoter brief">
-          <input type="hidden" name="source" value="live page, promoter">
-          <div class="form-row">
-            <div class="field">
-              <label for="p-name">Your name</label>
-              <input id="p-name" type="text" name="name" class="input" autocomplete="name" required>
-            </div>
-            <div class="field">
-              <label for="p-org">Promoter or venue</label>
-              <input id="p-org" type="text" name="organisation" class="input" required>
-            </div>
-          </div>
-          <div class="field">
-            <label for="p-email">Email</label>
-            <input id="p-email" type="email" name="email" class="input" autocomplete="email" required>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="p-location">Location</label>
-              <input id="p-location" type="text" name="location" class="input" placeholder="City and venue" required>
-            </div>
-            <div class="field">
-              <label for="p-date">Date</label>
-              <input id="p-date" type="text" name="date" class="input" placeholder="Or a rough window">
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="p-capacity">Capacity</label>
-              <input id="p-capacity" type="text" name="capacity" class="input" inputmode="numeric">
-            </div>
-            <div class="field">
-              <label for="p-budget">Budget</label>
-              <input id="p-budget" type="text" name="budget" class="input" placeholder="Fee for the act">
-            </div>
-          </div>
-          <div class="field">
-            <label for="p-brief">The brief</label>
-            <textarea id="p-brief" name="brief" class="input" rows="4" placeholder="Genre, slot, set length, the kind of night it is" required></textarea>
-          </div>
-          <div class="field">
-            <label for="p-heard">How did you hear about us? <span class="opt">(optional)</span></label>
-            <select id="p-heard" name="heard_about" class="input">
-              <option value="" selected>Choose one</option>
-              <option value="Instagram">Instagram</option>
-              <option value="Google search">Google search</option>
-              <option value="AI assistant (ChatGPT, Claude, Gemini, etc.)">An AI assistant (ChatGPT, Claude, Gemini, etc.)</option>
-              <option value="LinkedIn">LinkedIn</option>
-              <option value="Another promoter or venue">Another promoter or venue</option>
-              <option value="An artist on our roster">An artist on our roster</option>
-              <option value="Other">Other</option>
-            </select>
-          </div>
-          <button type="submit" class="form-submit">Send the brief</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
 
@@ -1179,8 +1200,9 @@
     <section class="section-pad rule" id="join">
       <div class="wrap contact-grid">
         <div>
-          <h2 class="h2">Join Sahaya Live</h2>
-          <p class="contact-lede">Send us your music, tell us what your live show looks like and pick the cities you can realistically get to. When the right show comes up, we'll be in touch.</p>
+          <p class="join-kicker">Records build listeners. Shows build fans.</p>
+          <h2 class="h2">Join free</h2>
+          <p class="contact-lede">A few minutes, that&rsquo;s it. Tell us about your music, your live set and where you can play. When the right show comes up, we&rsquo;ll be in touch.</p>
           <div class="contact-links">
             <div class="contact-link"><span>Joining fee</span><span>None</span></div>
             <div class="contact-link"><span>Obligation</span><span>None. You choose every show.</span></div>
@@ -1277,30 +1299,109 @@
       </div>
     </section>
 
-    <!-- FINALE -->
-    <section class="section-pad rule finale">
-      <div class="wrap">
-        <h2 class="h2">Records build listeners. <span class="outline">Shows build fans.</span></h2>
-        <p class="section-intro" style="margin-top:28px">Sahaya Live exists to take what you're building online and put it in front of real people.</p>
-        <ul class="finale-steps">
-          <li>Make the music.</li>
-          <li>Build the audience.</li>
-          <li>Play the room.</li>
-        </ul>
-        <a href="#join" class="btn btn-solid">Join Sahaya Live</a>
+    <!-- PROMOTERS -->
+    <section class="section-pad rule" id="promoters">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="hero-kicker">For promoters and venues</p>
+          <h2 class="h2">Need an artist?</h2>
+          <p class="contact-lede">Tell us what the room needs and we&rsquo;ll come back with independent acts that fit. Any genre, any format.</p>
+          <ul class="promoter-list">
+            <li>No endless submissions</li>
+            <li>No trawling Instagram</li>
+            <li>No fifty irrelevant emails</li>
+          </ul>
+        </div>
+
+        <form class="form js-form" action="https://formspree.io/f/xojzjjqp" method="POST" novalidate data-label="Send the brief">
+          <input type="hidden" name="_subject" value="Sahaya Live: new promoter brief">
+          <input type="hidden" name="source" value="live page, promoter">
+          <div class="form-row">
+            <div class="field">
+              <label for="p-name">Your name</label>
+              <input id="p-name" type="text" name="name" class="input" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="p-org">Promoter or venue</label>
+              <input id="p-org" type="text" name="organisation" class="input" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="p-email">Email</label>
+            <input id="p-email" type="email" name="email" class="input" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="p-location">Location</label>
+              <input id="p-location" type="text" name="location" class="input" placeholder="City and venue" required>
+            </div>
+            <div class="field">
+              <label for="p-date">Date</label>
+              <input id="p-date" type="text" name="date" class="input" placeholder="Or a rough window">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="p-capacity">Capacity</label>
+              <input id="p-capacity" type="text" name="capacity" class="input" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="p-budget">Budget</label>
+              <input id="p-budget" type="text" name="budget" class="input" placeholder="Fee for the act">
+            </div>
+          </div>
+          <div class="field">
+            <label for="p-brief">The brief</label>
+            <textarea id="p-brief" name="brief" class="input" rows="4" placeholder="Genre, slot, set length, the kind of night it is" required></textarea>
+          </div>
+          <div class="field">
+            <label for="p-heard">How did you hear about us? <span class="opt">(optional)</span></label>
+            <select id="p-heard" name="heard_about" class="input">
+              <option value="" selected>Choose one</option>
+              <option value="Instagram">Instagram</option>
+              <option value="Google search">Google search</option>
+              <option value="AI assistant (ChatGPT, Claude, Gemini, etc.)">An AI assistant (ChatGPT, Claude, Gemini, etc.)</option>
+              <option value="LinkedIn">LinkedIn</option>
+              <option value="Another promoter or venue">Another promoter or venue</option>
+              <option value="An artist on our roster">An artist on our roster</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <button type="submit" class="form-submit">Send the brief</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
+
+  <section class="ig-band" aria-labelledby="ig-title">
+    <div class="wrap ig-band-inner">
+      <div>
+        <p class="ig-kicker">Follow the journey</p>
+        <h2 class="ig-handle" id="ig-title"><a href="https://www.instagram.com/sahaya.group/" target="_blank" rel="noopener" data-ig-follow="band_handle">@sahaya.group</a></h2>
+        <p>Shows, line-ups and the artists we&rsquo;re booking. Follow along on Instagram.</p>
+      </div>
+      <a class="ig-btn" href="https://www.instagram.com/sahaya.group/" target="_blank" rel="noopener" data-ig-follow="band_button"><svg class="ig-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Follow on Instagram</a>
+    </div>
+  </section>
 
   <footer>
     <div class="wrap footer-inner">
       <span><strong>SAHAYA</strong>&nbsp;|&nbsp;Music, Live &amp; Brands</span>
       <ul class="footer-list">
         <li>UK-based independent music infrastructure</li>
+        <li><a class="footer-ig" href="https://www.instagram.com/sahaya.group/" target="_blank" rel="noopener" data-ig-follow="footer"><svg class="ig-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@sahaya.group</a></li>
         <li>&copy; 2026 Sahaya</li>
       </ul>
     </div>
   </footer>
+
+  <aside class="ig-toast" role="dialog" aria-label="Follow Sahaya on Instagram" inert>
+    <p class="ig-toast-title">Follow @sahaya.group</p>
+    <button class="ig-close" type="button" aria-label="Close">&times;</button>
+    <p class="ig-toast-text">Results, live shows and brand collaborations, as they happen.</p>
+    <a class="ig-btn" href="https://www.instagram.com/sahaya.group/" target="_blank" rel="noopener" data-ig-follow="popup"><svg class="ig-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Follow on Instagram</a>
+  </aside>
 
   <script>
     // Nav: scrolled state + mobile menu
@@ -1318,6 +1419,11 @@
       nav.classList.remove('open');
       toggle.setAttribute('aria-expanded', 'false');
       toggle.textContent = 'Menu';
+    }));
+
+    // Analytics: which "Join free" button people click
+    document.querySelectorAll('[data-cta]').forEach(a => a.addEventListener('click', () => {
+      if (typeof gtag === 'function') gtag('event', 'cta_click', { cta_location: a.dataset.cta, page: 'sahaya_live' });
     }));
 
     // Both forms send to Formspree without leaving the page
@@ -1351,7 +1457,16 @@
             form.querySelectorAll('input:not([type=hidden]), select, textarea').forEach(f => { f.disabled = true; });
             btn.textContent = 'Sent';
             btn.classList.add('is-sent');
-            status.textContent = "Got it. We'll be in touch.";
+            status.innerHTML = "Got it. We'll be in touch. In the meantime, <a href=\"https://www.instagram.com/sahaya.group/\" target=\"_blank\" rel=\"noopener\" data-ig-follow=\"form_success\">follow us on Instagram</a>.";
+            // Analytics: count a successful form as a lead
+            if (typeof gtag === 'function') {
+              const src = (form.querySelector('[name=source]') || {}).value || '';
+              gtag('event', 'generate_lead', {
+                form_name: src.includes('promoter') ? 'live_promoter_brief' : 'live_artist_join',
+                page: 'sahaya_live',
+                heard_about: form.heard_about ? form.heard_about.value : ''
+              });
+            }
           } else {
             const j = await res.json().catch(() => ({}));
             btn.disabled = false;
@@ -1365,6 +1480,40 @@
         }
       });
     });
+    // Instagram: follow prompts + tracking
+    (() => {
+      const IG = 'https://www.instagram.com/sahaya.group/', PAGE = 'sahaya_live', KEY = 'sahaya_ig_toast';
+      const track = (where) => { if (typeof gtag === 'function') gtag('event', 'ig_follow_click', { location: where, page: PAGE }); };
+      const store = { get() { try { return Number(localStorage.getItem(KEY)) || 0; } catch (e) { return 0; } },
+                      set(v) { try { localStorage.setItem(KEY, String(v)); } catch (e) {} } };
+      document.addEventListener('click', e => {
+        const a = e.target.closest('a[data-ig-follow]');
+        if (!a) return;
+        track(a.dataset.igFollow);
+        store.set(Date.now() + 1000 * 60 * 60 * 24 * 365); // followed or tried to: stop asking
+        hide();
+      });
+      // Gentle slide-in prompt: after real interest, once, never over a form
+      const toast = document.querySelector('.ig-toast');
+      if (!toast) return;
+      let shown = false, dismissed = store.get() > Date.now();
+      const forms = [...document.querySelectorAll('form')];
+      const formInView = () => forms.some(f => { const r = f.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; });
+      const show = () => { if (shown || dismissed || formInView()) return; shown = true; toast.classList.add('is-on'); toast.removeAttribute('inert'); if (typeof gtag === 'function') gtag('event', 'ig_prompt_shown', { page: PAGE }); };
+      function hide() { toast.classList.remove('is-on'); toast.setAttribute('inert', ''); }
+      toast.querySelector('.ig-close').addEventListener('click', () => {
+        dismissed = true; hide(); store.set(Date.now() + 1000 * 60 * 60 * 24 * 14); // ask again in 2 weeks
+        if (typeof gtag === 'function') gtag('event', 'ig_prompt_dismissed', { page: PAGE });
+      });
+      let ready = false;
+      setTimeout(() => { ready = true; check(); }, 20000);
+      const check = () => {
+        if (shown) { if (formInView()) hide(); return; }
+        const depth = (scrollY + innerHeight) / document.documentElement.scrollHeight;
+        if (ready || depth > 0.5) show();
+      };
+      addEventListener('scroll', check, { passive: true });
+    })();
   </script>
 </body>
 </html>
