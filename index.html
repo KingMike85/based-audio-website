@@ -852,9 +852,14 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      animation: wall-left 165s linear infinite;
+      animation: wall-left 80s linear infinite;
+      will-change: transform;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
     }
-    .wall-row--right .wall-track { animation-name: wall-right; animation-duration: 195s; }
+    .wall-row--right .wall-track { animation-name: wall-right; animation-duration: 95s; }
+    /* Phones: keep each moving row under the iPhone's maximum layer width so both rows render */
+    @media (max-width: 640px) { .wall-rows { --tile: 80px; } }
     .wall-track li { flex: 0 0 auto; padding-right: var(--gap); }
     .wall-track img {
       width: var(--tile);
