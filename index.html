@@ -1476,6 +1476,18 @@
             </select>
           </div>
           <div class="field">
+            <label for="f-budget">What budget have you allocated towards marketing your next release?</label>
+            <select id="f-budget" name="marketing_budget" class="input" required>
+              <option value="" disabled selected>Choose one</option>
+              <option value="Under £100">Under &pound;100</option>
+              <option value="£100–£249">&pound;100&ndash;&pound;249</option>
+              <option value="£250–£499">&pound;250&ndash;&pound;499</option>
+              <option value="£500–£999">&pound;500&ndash;&pound;999</option>
+              <option value="£1,000+">&pound;1,000+</option>
+              <option value="Still exploring my options">I&rsquo;m still exploring my options</option>
+            </select>
+          </div>
+          <div class="field">
             <label for="f-heard">How did you hear about us? <span class="opt">(optional)</span></label>
             <select id="f-heard" name="heard_about" class="input">
               <option value="" selected>Choose one</option>
@@ -1691,6 +1703,7 @@
               form_name: 'artist_enquiry',
               page: 'for_artists',
               monthly_listeners: form.monthly_listeners ? form.monthly_listeners.value : '',
+              marketing_budget: form.marketing_budget ? form.marketing_budget.value : '',
               heard_about: form.heard_about ? form.heard_about.value : ''
             });
           }
